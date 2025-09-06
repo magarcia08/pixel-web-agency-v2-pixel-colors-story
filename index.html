@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel & Web — Agencia de sitios y automatizaciones</title>
+  <meta name="description" content="Creamos sitios web rápidos, con SEO y enfoque en conversión. Automatizamos tus flujos para captar más clientes.">
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-whatsapp="+57 3000000000">
+  <header class="main-header">
+    <div class="container header-content">
+      <div class="logo">
+        <span class="logo-dot"></span> Pixel & Web
+      </div>
+      <nav class="nav">
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#proceso">Proceso</a>
+        <a href="index.html#precios">Precios</a>
+        <a href="contacto.html" class="theme-btn">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero">
+        <div>
+          <h1>Sitios web y automatizaciones para que vendas más</h1>
+          <p>Landing pages, E‑commerce y webs corporativas con SEO técnico, alto rendimiento y un diseño que convierte.</p>
+          <div class="badges">
+            <span class="badge">Lighthouse 90+ 🔥</span>
+            <span class="badge">SEO ready</span>
+            <span class="badge">Soporte cercano</span>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:14px">
+            <a class="theme-btn" href="https://wa.me/573000000000?text=Hola%20quiero%20cotizar%20mi%20sitio" target="_blank">Cotiza por WhatsApp</a>
+            <a class="btn btn-outline" href="contacto.html">Agenda una asesoría</a>
+          </div>
+          <div class="kpis">
+            <div class="kpi">Tiempo de entrega: 1–4 semanas</div>
+            <div class="kpi">Soporte y mantenimiento opcional</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Calculadora de precio</h3>
+          <div class="calculator">
+            <label>Tipo de sitio
+              <select id="siteType" class="input">
+                <option value="landing">Landing</option>
+                <option value="corporativo">Corporativo</option>
+                <option value="ecommerce">E‑commerce</option>
+                <option value="app">Web App</option>
+              </select>
+            </label>
+            <label>Nº de páginas <input id="pages" class="input" type="number" min="1" value="1"></label>
+            <label><input type="checkbox" id="cms"> CMS</label>
+            <label><input type="checkbox" id="multi"> Multi‑idioma</label>
+            <label><input type="checkbox" id="seo"> SEO técnico</label>
+            <fieldset style="border:0;padding:0">
+              <legend>Integraciones</legend>
+              <label><input type="checkbox" name="integration" value="whatsapp"> WhatsApp</label>
+              <label><input type="checkbox" name="integration" value="payments"> Pasarela de pago</label>
+              <label><input type="checkbox" name="integration" value="chatbot"> Chatbot</label>
+            </fieldset>
+            <label><input type="checkbox" id="express"> Entrega exprés</label>
+            <div class="calc-result">
+              <div id="calcOut" style="font-weight:800;font-size:20px">$—</div>
+              <div id="calcBreak" style="color:#bdbdbd"></div>
+            </div>
+            <div style="display:flex;gap:10px">
+              <button id="whatsappCalc" class="theme-btn" type="button">Enviar cálculo por WhatsApp</button>
+              <a class="btn btn-outline" href="contacto.html">Solicitar cotización</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section services">
+      <div class="container">
+        <h2>Servicios</h2>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Landing Page</h3>
+            <p>Una página enfocada en conversión, rápida, clara y optimizada para campañas.</p>
+            <div class="price">Desde $1.200 USD</div>
+          </div>
+          <div class="card">
+            <h3>E‑commerce</h3>
+            <p>Tienda lista para vender con pasarela de pagos, administración y métricas.</p>
+            <div class="price">Desde $2.800 USD</div>
+          </div>
+          <div class="card">
+            <h3>Sitio Corporativo</h3>
+            <p>Multi‑página, CMS y blog para comunicar autoridad y captar oportunidades.</p>
+            <div class="price">Desde $1.800 USD</div>
+          </div>
+          <div class="card">
+            <h3>SEO técnico</h3>
+            <p>Mejoras on‑page, rendimiento y estructura para posicionarte mejor.</p>
+            <div class="price">Planes desde $600 USD</div>
+          </div>
+          <div class="card">
+            <h3>Automatizaciones</h3>
+            <p>Chatbots, flujos y zaps para responder más rápido y no perder leads.</p>
+            <div class="price">Desde $400 USD</div>
+          </div>
+          <div class="card">
+            <h3>Mantenimiento</h3>
+            <p>Soporte, actualizaciones, mejoras continuas y monitoreo.</p>
+            <div class="price">Mensual desde $120 USD</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proceso" class="section process">
+      <div class="container">
+        <h2>Proceso</h2>
+        <div class="grid">
+          <div class="step card"><div class="num">1</div><div><b>Descubrimiento.</b> Breve llamada para entender objetivos y alcances.</div></div>
+          <div class="step card"><div class="num">2</div><div><b>Diseño.</b> Prototipo navegable y feedback rápido.</div></div>
+          <div class="step card"><div class="num">3</div><div><b>Desarrollo.</b> Web veloz, accesible, SEO‑ready.</div></div>
+          <div class="step card"><div class="num">4</div><div><b>Lanzamiento.</b> Medición, soporte y optimizaciones.</div></div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="historia" class="section">
+      <div class="container">
+        <h2>Nuestra historia</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>De estudiantes a fundar Pixel & Web</h3>
+            <p>Somos dos estudiantes con hambre de aprender y construir. Empezamos ayudando a negocios locales con sitios sencillos y, entre clases y trasnochadas, descubrimos que podíamos entregar algo mejor: webs rápidas, claras y enfocadas en vender.</p>
+          </div>
+          <div class="card">
+            <h3>¿Por qué elegirnos si recién empezamos?</h3>
+            <ul>
+              <li><b>Enfoque total:</b> pocos proyectos, máxima dedicación.</li>
+              <li><b>Transparencia:</b> presupuesto claro y entregables definidos.</li>
+              <li><b>Mejora continua:</b> iteramos contigo; cada semana ves avances.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Nuestro plan</h3>
+            <ol>
+              <li><b>Descubrimiento:</b> entendemos tu negocio y objetivo.</li>
+              <li><b>Diseño:</b> prototipo navegable para validar rápido.</li>
+              <li><b>Desarrollo:</b> SEO técnico, rendimiento y accesibilidad.</li>
+              <li><b>Lanzamiento:</b> medición, soporte y mejoras.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h3>Compromisos con tus resultados</h3>
+          <ul>
+            <li>Tiempo de carga objetivo < 2.5s (Lighthouse 90+).</li>
+            <li>Estructura SEO lista: meta tags, Open Graph y sitemap.</li>
+            <li>Formularios que convierten y WhatsApp a un clic.</li>
+          </ul>
+          <p><i>Sin portafolio aún, pero con energía, método y ganas de que seas nuestro primer caso de éxito.</i></p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section faq">
+      <div class="container">
+        <h2>Preguntas frecuentes</h2>
+        <details><summary>¿En cuánto tiempo entregan?</summary><p>De 1 a 4 semanas, según el alcance y la complejidad.</p></details>
+        <details><summary>¿Incluye SEO?</summary><p>Incluimos SEO técnico base. Planes avanzados opcionales.</p></details>
+        <details><summary>¿Dan soporte?</summary><p>Sí, con planes mensuales de mantenimiento.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="cols">
+        <div>
+          <div class="logo"><span class="logo-dot"></span> Pixel & Web</div>
+          <p>Diseñamos, desarrollamos y posicionamos tu web con velocidad, SEO y enfoque en conversión.</p>
+        </div>
+        <div>
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="index.html#servicios">Servicios</a></li>
+                        <li><a href="index.html#precios">Precios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="legal/privacidad.html">Privacidad</a></li>
+            <li><a href="legal/terminos.html">Términos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2025 Pixel & Web. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

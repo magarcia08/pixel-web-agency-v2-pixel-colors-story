@@ -1,0 +1,27 @@
+:root{
+  /* Pixel & Web palette */
+  --pink:#FF3DAE;         /* rosado */
+  --navy:#0A0F2C;         /* azul oscuro */
+  --sky:#3DBBFF;          /* azul celeste */
+  --purple:#8B5CF6;       /* morado */
+  --white:#ffffff;
+  --muted:#9BB0C9;
+
+  /* Derived tokens */
+  --bg: var(--navy);
+  --surface: #101633;
+  --surface-2: #0F1430;
+  --text: #EAF2FF;
+  --text-2:#C9D6EA;
+  --accent: var(--pink);
+  --accent-2: var(--purple);
+  --radius: 18px;
+  --shadow: 0 12px 32px rgba(10,15,44,.35);
+  --container: 1180px;
+  --space: 16px;
+  --space-lg: 28px;
+  --space-xl: 48px;
+  --space-xxl: 84px;
+  --font-title: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial;
+  --font-text: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial;
+}
